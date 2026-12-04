@@ -1,61 +1,68 @@
-# Nguyen Huu Tri
+![Nguyen Huu Tri — AI Research & Engineering](assets/profile/hero.svg)
 
-AI / Computer Vision student building research-oriented machine-learning systems and practical software products.
+I design and experimentally evaluate algorithms, learning architectures, and AI systems, with an emphasis on **representation learning, efficient computation, and reproducible research**.
 
-My current interests include **facial expression recognition, graph learning, computer vision, applied AI, and software engineering**.
+[LinkedIn](https://www.linkedin.com/in/irthn1311/) · [Repositories](https://github.com/Irthn1311?tab=repositories) · [Collaborative contributions](#collaborative-contributions)
 
-## Selected projects
+## Research focus
 
-### [FER2013 Graph Research](https://github.com/Irthn1311/FER2013_Graph)
-Graph-based facial-expression-recognition experiments on FER-2013, including pixel-level graph representations, motif discovery, class-aware retrieval, graph matching, diagnostics, and visualization.
+- **Algorithms & efficient computation** — graph algorithms, approximate nearest neighbor search, multi-core parallelism, and memory-aware systems.
+- **Machine learning & representation** — graph neural networks, hierarchical representations, computer vision, and structural recognition.
+- **Adaptive AI systems** — task coordination, evidence-grounded reasoning, selective model invocation, and reliable execution.
 
-**Focus:** Python · Graph Learning · Computer Vision · FER
+## Selected research & engineering
 
-### [TRIAGE-EG — AI Challenge 2026](https://github.com/Irthn1311/AIC2026_TeamPTK_SGU)
-Active video-retrieval competition project with reproducible data/frame contracts, baseline retrieval, evaluation, testing, and a local → GitHub → Kaggle experiment workflow.
+<table>
+<tr>
+<td width="132"><img src="assets/profile/pact.svg" width="132" alt="Conceptual partitioned graph and traversal" /></td>
+<td><strong>PACT-ANN</strong> — Partition-Aware Approximate Nearest Neighbor Search<br/>Graph-based similarity search on multi-core CPUs. Research on construction, parallel traversal, adaptive strategies, and resource efficiency.<br/><em>Academic research · private repository</em></td>
+</tr>
+<tr>
+<td width="132"><a href="https://github.com/Irthn1311/FER2013_Graph"><img src="assets/profile/mpg.svg" width="132" alt="Pixel lattice and hierarchical motif graph" /></a></td>
+<td><strong><a href="https://github.com/Irthn1311/FER2013_Graph">MPG-FER</a></strong> — Motif–Pixel–Graph Facial Expression Recognition<br/>Hierarchical graph learning with pixel representations, spatial motif composition, and geometry-aware graph attention.<br/><em>Public research implementation · multi-seed evaluation · ablation studies</em></td>
+</tr>
+<tr>
+<td width="132"><a href="https://github.com/Phat-le2005/momo"><img src="assets/profile/finresolve.svg" width="132" alt="Evidence and adaptive multi-agent reasoning motif" /></a></td>
+<td><strong><a href="https://github.com/Phat-le2005/momo">FinResolve AI</a></strong> — Adaptive Multi-Agent Intelligence<br/>Evidence-grounded reasoning, obligation-driven coordination, value-aware model admission, and governed financial workflows.<br/><em>Collaborative engineering · <a href="https://github.com/Phat-le2005/momo/pulls?q=is%3Apr+author%3AIrthn1311">my contributions</a></em></td>
+</tr>
+<tr>
+<td width="132"><a href="https://github.com/Luphuc2005/MathMate"><img src="assets/profile/mathmate.svg" width="132" alt="Mathematical expression scope and structural tree motif" /></a></td>
+<td><strong><a href="https://github.com/Luphuc2005/MathMate">MathMate</a></strong> — Mathematical OCR &amp; Structural Recognition<br/>Layout-aware handwriting segmentation, expression recognition prototypes, review workflows, and cross-device ink capture.<br/><em>Collaborative engineering · <a href="https://github.com/Phat-le2005/Coach_Learning/pulls?q=is%3Apr+author%3AIrthn1311">contributions in predecessor repository</a></em></td>
+</tr>
+</table>
 
-**Stack:** Python · Multimodal Retrieval · Video Search · Evaluation · Kaggle
+*Project artwork is conceptual; see the linked repositories for technical details and evidence.*
 
-### [Smart School Bus Tracking System](https://github.com/Irthn1311/Smart_School_Bus_Tracking_System)
-Full-stack school transportation platform with multi-role workflows, realtime GPS tracking, trip-state updates, maps, and notifications.
+## Further work
 
-**Stack:** Next.js · React · Node.js · Express · Socket.IO · MySQL
+- [AI Video Producer](https://github.com/Irthn1311/AI-Video-Producer) — local-first agent tooling for reproducible software demo production (preview).
+- [Semantic Search Lab](https://github.com/Irthn1311/PatternRecognition_Seminar) — Chroma VectorDB, multilingual embeddings, BM25, and retrieval evaluation.
+- [TRIAGE-EG](https://github.com/Irthn1311/AIC2026_TeamPTK_SGU) — video retrieval baseline and experimental infrastructure.
+- [Rule-Based Expert System](https://github.com/Irthn1311/Rule-based-Expert-System_SGU) — forward chaining, certainty factors, and explainable diagnosis.
 
-### [Rule-Based Computer Troubleshooting Expert System](https://github.com/Irthn1311/Rule-based-Expert-System_SGU)
-Explainable symbolic-AI system using forward chaining, certainty factors, dynamic questioning, and a Flask web interface.
+## Collaborative contributions
 
-**Stack:** Python · Flask · Rule-Based Reasoning · Explainable AI · pytest
+Selected technical changes, linked to their implementation discussions:
 
-### [Bitcoin Market & On-Chain Data Mining](https://github.com/Irthn1311/DataMining_Bitcoin_UsingMarketDatawOnChain)
-Data-mining workflow combining market, on-chain, and event-window data for clustering, association analysis, event studies, and time-aware classification.
+- **FinResolve:** [Adaptive Coordinator](https://github.com/Phat-le2005/momo/pull/6), [EGCR](https://github.com/Phat-le2005/momo/pull/7), [VARA](https://github.com/Phat-le2005/momo/pull/8), and [commerce operations](https://github.com/Phat-le2005/momo/pull/10) — merged contributions.
+- **MathMate:** [structural OCR prototype](https://github.com/Phat-le2005/Coach_Learning/pull/31), [hierarchical transcription review](https://github.com/Phat-le2005/Coach_Learning/pull/34), and [cross-device synchronization](https://github.com/Phat-le2005/Coach_Learning/pull/36) — prototypes and merged engineering changes.
+- **Reinforcement learning:** [SAC learning signals](https://github.com/doduyquy/sgu-team-2026-advanced-ai-subject/pull/48) and [terminal-aware critic replay](https://github.com/doduyquy/sgu-team-2026-advanced-ai-subject/pull/49) — ongoing experiments.
 
-**Stack:** Python · pandas · scikit-learn · Data Mining · Time-Series Evaluation
+## Technical toolkit
 
-### [Student Management System](https://github.com/Irthn1311/Student-Management-System_CSharp_SGU2025)
-Desktop school-management system with heuristic teaching assignment and Tabu Search timetable generation.
+**Research & computation:** Python, C++, PyTorch, NumPy, SciPy, graph learning, information retrieval, model evaluation.
 
-**Stack:** C# · WinForms · .NET Framework · MySQL · Optimization
+**Engineering & infrastructure:** TypeScript, Git, Linux, Docker, PostgreSQL, REST APIs, testing and CI.
 
-## Technical areas
+**Methodology:** controlled experiments, ablations, benchmarking and reproducible research workflows.
 
-**AI / Machine Learning**  
-Python · Computer Vision · Graph Learning · Multimodal Retrieval · scikit-learn · PyTorch / TensorFlow workflows · Model Evaluation
+<details>
+<summary>Additional software and coursework</summary>
 
-**Backend / Data**  
-Flask · Node.js · Express · REST APIs · MySQL · PostgreSQL-oriented workflows
+- [Smart School Bus Tracking System](https://github.com/Irthn1311/Smart_School_Bus_Tracking_System) — real-time transportation workflows.
+- [Bitcoin Market & On-Chain Data Mining](https://github.com/Irthn1311/DataMining_Bitcoin_UsingMarketDatawOnChain) — time-aware data mining and evaluation.
+- [Student Management System](https://github.com/Irthn1311/Student-Management-System_CSharp_SGU2025) — desktop software and timetable optimization.
 
-**Frontend / Software**  
-React · Next.js · PyQt5 · C# WinForms · Java Swing · Git/GitHub
+Reference forks are attributed to their upstream authors. Research repositories may remain restricted while work is ongoing.
 
-## Current focus
-
-- Facial Expression Recognition research
-- Graph-based visual representation learning
-- Approximate Nearest Neighbor algorithms for large-scale data
-- Reproducible AI experiments that can be turned into usable software
-
-## Repository policy
-
-My GitHub contains both current projects and historical coursework. The six repositories above are the best starting points for portfolio review.
-
-Forked reference repositories are kept for reproduction / study and are explicitly attributed to their upstream sources.
+</details>
