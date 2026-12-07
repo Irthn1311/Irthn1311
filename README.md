@@ -1,5 +1,7 @@
 <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/profile/identity-dark-motion.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/identity-dark.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile/identity-light-motion.svg">
   <img alt="Nguyen Huu Tri — AI Research &amp; Engineering" src="assets/profile/identity-light.svg" width="920">
 </picture>
 
@@ -16,12 +18,12 @@ I explore how algorithms, learned representations, and system architecture can m
 ## Featured work
 
 <p>
-  <a href="#pact-ann"><img alt="PACT-ANN — graph search" src="assets/profile/gallery-pact.svg" width="48%"></a>
-  <a href="https://github.com/Irthn1311/FER2013_Graph"><img alt="MPG-FER — graph learning" src="assets/profile/gallery-mpg.svg" width="48%"></a>
+  <a href="#pact-ann"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile/gallery-pact-motion.svg"><img alt="PACT-ANN — graph search" src="assets/profile/gallery-pact.svg" width="48%"></picture></a>
+  <a href="https://github.com/Irthn1311/FER2013_Graph"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile/gallery-mpg-motion.svg"><img alt="MPG-FER — graph learning" src="assets/profile/gallery-mpg.svg" width="48%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/Phat-le2005/momo"><img alt="FinResolve AI — adaptive agents" src="assets/profile/gallery-finresolve.svg" width="48%"></a>
-  <a href="https://github.com/Luphuc2005/MathMate"><img alt="MathMate — structural OCR" src="assets/profile/gallery-mathmate.svg" width="48%"></a>
+  <a href="https://github.com/Phat-le2005/momo"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile/gallery-finresolve-motion.svg"><img alt="FinResolve AI — adaptive agents" src="assets/profile/gallery-finresolve.svg" width="48%"></picture></a>
+  <a href="https://github.com/Luphuc2005/MathMate"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile/gallery-mathmate-motion.svg"><img alt="MathMate — structural OCR" src="assets/profile/gallery-mathmate.svg" width="48%"></picture></a>
 </p>
 
 ### PACT-ANN
