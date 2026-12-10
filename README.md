@@ -5,6 +5,8 @@
   <img alt="Nguyen Huu Tri — AI Research &amp; Engineering" src="assets/profile/identity-light.svg" width="920">
 </picture>
 
+**Research Member, IC-IP Laboratory — Saigon University** (2026–present).
+
 I explore how algorithms, learned representations, and system architecture can make AI more efficient and reliable. My work connects research prototypes with **controlled experiments, reproducible evaluation, and practical engineering**.
 
 [LinkedIn](https://www.linkedin.com/in/irthn1311/) · [Research & engineering](#featured-work) · [Contributions](#collaborative-contributions)
